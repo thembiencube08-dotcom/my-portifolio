@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Your Name</title>
+  <meta name="description" content="Modern student developer portfolio with projects, experience, and contact form.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="home">
+    <nav class="navbar container">
+      <!-- Replace with your name -->
+      <a class="logo" href="#home">Thembelihle Hazel Ncube</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn-light" href="#contact">Let's Talk</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section">
+      <div class="container">
+        <div class="hero-content reveal">
+          <!-- Replace with your name -->
+          <h1>Hi, I'm Thembelihle Hazel Ncube</h1>
+          <p class="typing-line">I'm <span id="typing-text" aria-live="polite"></span><span class="typing-cursor">|</span></p>
+          <!-- Replace with your summary -->
+          <p class="hero-description">
+            I am a student developer building modern and practical digital products while growing my frontend and backend skills.
+            I enjoy transforming ideas into clean, responsive, and user-focused websites.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">Get in Touch</a>
+            <a class="btn btn-outline" href="#">Download CV</a>
+          </div>
+          <div class="social-links">
+            <!-- Replace with your links -->
+            <a href="https://thembiencube08-dotcom.github.io" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M12 .5C5.65.5.5 5.67.5 12.05c0 5.1 3.3 9.42 7.87 10.95.58.1.79-.25.79-.56 0-.28-.01-1.19-.02-2.16-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.04-.72.08-.7.08-.7 1.16.08 1.76 1.19 1.76 1.19 1.02 1.77 2.68 1.26 3.34.96.1-.75.4-1.26.72-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.47.11-3.06 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.62 1.59.23 2.77.11 3.06.74.81 1.18 1.84 1.18 3.1 0 4.43-2.7 5.4-5.26 5.69.41.35.78 1.03.78 2.08 0 1.5-.01 2.71-.01 3.08 0 .31.21.67.8.56A11.58 11.58 0 0 0 23.5 12.05C23.5 5.67 18.35.5 12 .5Z"/>
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/thembiencube08-dotcom" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.11 1 2.48 1s2.5 1.12 2.5 2.5ZM.5 8h4V24h-4V8Zm7 0h3.83v2.18h.05c.53-1.01 1.83-2.18 3.76-2.18 4.02 0 4.76 2.65 4.76 6.1V24h-4v-7.8c0-1.86-.03-4.25-2.6-4.25-2.6 0-3 2.03-3 4.12V24h-4V8Z"/>
+              </svg>
+            </a>
+            <a href="mailto:thembiencube08@gmail.com" aria-label="Gmail">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M18.9 2H22l-6.78 7.75L23.2 22h-6.25l-4.9-6.4L6.45 22H3.33l7.25-8.28L.8 2h6.4l4.44 5.88L18.9 2Zm-1.1 18h1.73L6.25 3.9H4.4L17.8 20Z"/>
+              </svg>
+            </a>
+            <a href="#" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.8A3.95 3.95 0 0 0 3.8 7.75v8.5a3.95 3.95 0 0 0 3.95 3.95h8.5a3.95 3.95 0 0 0 3.95-3.95v-8.5a3.95 3.95 0 0 0-3.95-3.95h-8.5Zm8.98 1.37a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 1.8A3.2 3.2 0 1 0 12 15.2 3.2 3.2 0 0 0 12 8.8Z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">About Me</p>
+          <h2>Student developer focused on growth and real-world impact.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card reveal">
+            <h3>About</h3>
+            <p>
+              I am currently building my career as a developer through consistent learning and practical projects. I enjoy solving
+              real problems with thoughtful design and clean code, and I am actively improving in frontend, backend, and collaboration workflows.
+            </p>
+          </div>
+          <div class="hero-image-wrap reveal">
+            <img src="./images/IMG-20260408-WA0006.jpg" alt="my image">
+          </div>
+          <div class="about-card reveal">
+            <h3>Core Skills</h3>
+            <div class="skill-list">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>Python</span>
+            </div>
+            <div class="about-card stats-card reveal" style="border: none; background: transparent; box-shadow: none; padding: 0; margin-top: 20px;">
+              <article>
+                <strong>5+</strong>
+                <p>Projects</p>
+              </article>
+              <article>
+                <strong>80%</strong>
+                <p>Progress</p>
+              </article>
+              <article>
+                <strong>3+</strong>
+                <p>Contributions</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">My Projects</p>
+          <h2>Selected work that reflects my current skillset.</h2>
+        </div>
+
+        <div class="project-grid">
+          <!-- Replace project content and links -->
+          <article class="project-card reveal">
+            <img src="./images/project-dwello.png" alt="Dwello real estate landing page project preview">
+            <div class="project-content">
+              <h3>Dwello Real Estate UI</h3>
+              <p>A premium real estate landing page with clean hierarchy, bold hero copy, and strong CTA placement.</p>
+              <div class="project-actions">
+                <a class="btn btn-small project-detail-btn" href="#" data-title="Dwello Real Estate UI" data-description="A premium real estate landing page with clean hierarchy, bold hero copy, and strong CTA placement." data-image="./images/project-dwello.png" data-details="Designed to highlight featured properties, promote trust with client testimonials, and keep the booking flow simple across desktop and mobile." data-link="https://thembiencube08-dotcom.github.io/Real-Estate" data-linktext="Open Live Site">View More</a>
+                <a class="icon-btn" href="https://thembiencube08-dotcom.github.io/Real-Estate" aria-label="Dwello Real Estate UI GitHub">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path fill="currentColor" d="M12 .5C5.65.5.5 5.67.5 12.05c0 5.1 3.3 9.42 7.87 10.95.58.1.79-.25.79-.56 0-.28-.01-1.19-.02-2.16-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.04-.72.08-.7.08-.7 1.16.08 1.76 1.19 1.76 1.19 1.02 1.77 2.68 1.26 3.34.96.1-.75.4-1.26.72-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.47.11-3.06 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.62 1.59.23 2.77.11 3.06.74.81 1.18 1.84 1.18 3.1 0 4.43-2.7 5.4-5.26 5.69.41.35.78 1.03.78 2.08 0 1.5-.01 2.71-.01 3.08 0 .31.21.67.8.56A11.58 11.58 0 0 0 23.5 12.05C23.5 5.67 18.35.5 12 .5Z"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <img src="./images/project-furniro.png" alt="Furniro furniture landing page project preview">
+            <div class="project-content">
+              <h3>Furniro Storefront</h3>
+              <p>A furniture landing page concept focused on product storytelling, spacing, and conversion-ready sections.</p>
+              <div class="project-actions">
+                <a class="btn btn-small project-detail-btn" href="#" data-title="Furniro Storefront" data-description="A furniture landing page concept focused on product storytelling, spacing, and conversion-ready sections." data-image="./images/project-furniro.png" data-details="Built for modern product showcase with visual hierarchy, shop categories, and a responsive hero that adapts cleanly to tablet and mobile." data-link="https://github.com/thembiencube08" data-linktext="See Code">View More</a>
+                <a class="icon-btn" href="https://github.com/thembiencube08" aria-label="Furniro Storefront GitHub">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path fill="currentColor" d="M12 .5C5.65.5.5 5.67.5 12.05c0 5.1 3.3 9.42 7.87 10.95.58.1.79-.25.79-.56 0-.28-.01-1.19-.02-2.16-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.04-.72.08-.7.08-.7 1.16.08 1.76 1.19 1.76 1.19 1.02 1.77 2.68 1.26 3.34.96.1-.75.4-1.26.72-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.47.11-3.06 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.62 1.59.23 2.77.11 3.06.74.81 1.18 1.84 1.18 3.1 0 4.43-2.7 5.4-5.26 5.69.41.35.78 1.03.78 2.08 0 1.5-.01 2.71-.01 3.08 0 .31.21.67.8.56A11.58 11.58 0 0 0 23.5 12.05C23.5 5.67 18.35.5 12 .5Z"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <img src="./images/project-dashboard.png" alt="Student dashboard project preview">
+            <div class="project-content">
+              <h3>Student Dashboard</h3>
+              <p>An analytics dashboard concept with profile, progress stats, and module tracking in a structured UI.</p>
+              <div class="project-actions">
+                <a class="btn btn-small project-detail-btn" href="#" data-title="Student Dashboard" data-description="An analytics dashboard concept with profile, progress stats, and module tracking in a structured UI." data-image="./images/project-dashboard.png" data-details="Includes performance cards, quick access navigation, and a dashboard layout intended for tracking student progress and tasks." data-link="https://thembiencube08-dotcom.github.io/student-dashboard" data-linktext="Open Dashboard">View More</a>
+                <a class="icon-btn" href="https://thembiencube08-dotcom.github.io/student-dashboard" aria-label="Student Dashboard GitHub">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path fill="currentColor" d="M12 .5C5.65.5.5 5.67.5 12.05c0 5.1 3.3 9.42 7.87 10.95.58.1.79-.25.79-.56 0-.28-.01-1.19-.02-2.16-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.04-.72.08-.7.08-.7 1.16.08 1.76 1.19 1.76 1.19 1.02 1.77 2.68 1.26 3.34.96.1-.75.4-1.26.72-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.47.11-3.06 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.62 1.59.23 2.77.11 3.06.74.81 1.18 1.84 1.18 3.1 0 4.43-2.7 5.4-5.26 5.69.41.35.78 1.03.78 2.08 0 1.5-.01 2.71-.01 3.08 0 .31.21.67.8.56A11.58 11.58 0 0 0 23.5 12.05C23.5 5.67 18.35.5 12 .5Z"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <img src="./images/Screenshot 2026-04-09 114438.png" alt="  My First Website project preview">
+            <div class="project-content">
+              <h3>Thembelihle's First Website</h3>
+              <p>A beginner's attempt at creating a simple, responsive website with modern design principles.</p>
+              <div class="project-actions">
+                <a class="btn btn-small project-detail-btn" href="#" data-title="Thembelihle's First Website" data-description="A beginner's attempt at creating a simple, responsive website with modern design principles." data-image="./images/Screenshot 2026-04-09 114438.png" data-details="Focused on responsive layout, clean typography, and introductory portfolio styling ideal for first-time web projects." data-link="https://thembiencube08-dotcom.github.io/first_website" data-linktext="View Live Site">View More</a>
+                <a class="icon-btn" href="https://thembiencube08-dotcom.github.io/first_website" aria-label="Thembelihle's First Website GitHub">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path fill="currentColor" d="M12 .5C5.65.5.5 5.67.5 12.05c0 5.1 3.3 9.42 7.87 10.95.58.1.79-.25.79-.56 0-.28-.01-1.19-.02-2.16-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.04-.72.08-.7.08-.7 1.16.08 1.76 1.19 1.76 1.19 1.02 1.77 2.68 1.26 3.34.96.1-.75.4-1.26.72-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.47.11-3.06 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.62 1.59.23 2.77.11 3.06.74.81 1.18 1.84 1.18 3.1 0 4.43-2.7 5.4-5.26 5.69.41.35.78 1.03.78 2.08 0 1.5-.01 2.71-.01 3.08 0 .31.21.67.8.56A11.58 11.58 0 0 0 23.5 12.05C23.5 5.67 18.35.5 12 .5Z"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <img src="./images/Design Taska Mobile App Flow.png" alt="Water Supply & Delivery App project preview">
+            <div class="project-content">
+              <h3>Water Supply & Delivery App</h3>
+              <p>An emergency water supply/delivery platform  designed to connect water suppliers and consumers.</p>
+              <div class="project-actions">
+                <a class="btn btn-small project-detail-btn" href="#" data-title="Water Supply & Delivery App" data-description="An emergency water supply/delivery platform designed to connect water suppliers and consumers." data-image="./images/Design Taska Mobile App Flow.png" data-details="Styled as a mobile-first solution with supplier discovery, order booking flow, and urgent delivery messaging." data-link="https://www.figma.com/make/9l0WEf8TYziux4XmeYT7Ut/Design-Taska-Mobile-App-Flow?t=lOxG4tE3K0p3uO7e-1&preview-route=%2Fhome" data-linktext="Open Design">View More</a>
+                <a class="icon-btn" href="https://www.figma.com/make/9l0WEf8TYziux4XmeYT7Ut/Design-Taska-Mobile-App-Flow?t=lOxG4tE3K0p3uO7e-1&preview-route=%2Fhome" aria-label="Water Supply & Delivery App Figma">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path fill="currentColor" d="M12 .5C5.65.5.5 5.67.5 12.05c0 5.1 3.3 9.42 7.87 10.95.58.1.79-.25.79-.56 0-.28-.01-1.19-.02-2.16-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.04-.72.08-.7.08-.7 1.16.08 1.76 1.19 1.76 1.19 1.02 1.77 2.68 1.26 3.34.96.1-.75.4-1.26.72-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.47.11-3.06 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.62 1.59.23 2.77.11 3.06.74.81 1.18 1.84 1.18 3.1 0 4.43-2.7 5.4-5.26 5.69.41.35.78 1.03.78 2.08 0 1.5-.01 2.71-.01 3.08 0 .31.21.67.8.56A11.58 11.58 0 0 0 23.5 12.05C23.5 5.67 18.35.5 12 .5Z"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <img src="./images/Screenshot 2026-04-09 120757.png" alt="Weather App project preview">
+            <div class="project-content">
+              <h3>Weather App</h3>
+              <p>A polished weather app concept focused on clean navigation, featured forecasts, and user-friendly interface.</p>
+              <div class="project-actions">
+                <a class="btn btn-small project-detail-btn" href="#" data-title="Weather App" data-description="A polished weather app concept focused on clean navigation, featured forecasts, and user-friendly interface." data-image="./images/Screenshot 2026-04-09 120757.png" data-details="Crafted to make weather search easy on any screen, with location-based forecasts, condition cards, and a friendly UI." data-link="https://thembiencube08-dotcom.github.io/weather-app" data-linktext="Open Weather App">View More</a>
+                <a class="icon-btn" href="https://thembiencube08-dotcom.github.io/weather-app" aria-label="Weather App GitHub">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path fill="currentColor" d="M12 .5C5.65.5.5 5.67.5 12.05c0 5.1 3.3 9.42 7.87 10.95.58.1.79-.25.79-.56 0-.28-.01-1.19-.02-2.16-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.04-.72.08-.7.08-.7 1.16.08 1.76 1.19 1.76 1.19 1.02 1.77 2.68 1.26 3.34.96.1-.75.4-1.26.72-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.47.11-3.06 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.62 1.59.23 2.77.11 3.06.74.81 1.18 1.84 1.18 3.1 0 4.43-2.7 5.4-5.26 5.69.41.35.78 1.03.78 2.08 0 1.5-.01 2.71-.01 3.08 0 .31.21.67.8.56A11.58 11.58 0 0 0 23.5 12.05C23.5 5.67 18.35.5 12 .5Z"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="section-cta reveal">
+          <a class="btn btn-outline" href="#projects">View More Projects</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">Experience</p>
+          <h2>Learning by building and shipping consistently.</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-card reveal">
+            <h3>Artificial Intelligence Researcher - Current</h3>
+            <p class="time-period">2026 - Present</p>
+            <p>Learning about artificial intelligence and its applications in various domains.</p>
+          </article>
+          <article class="timeline-card reveal">
+            <h3>Personal Product Designer</h3>
+            <p class="time-period">2026 - Present</p>
+            <p>Created a water supply and delivery app .</p>
+          </article>
+          <article class="timeline-card reveal">
+            <h3>Learning & Development</h3>
+            <p class="time-period">2026 - Present</p>
+            <p>Learnt Scratch programming and basic AI concepts.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="achievements">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">Achievements</p>
+          <h2>Progress milestones that show my growth.</h2>
+        </div>
+        <div class="achievement-grid">
+          <article class="achievement-card reveal">
+            <h3>UI Challenge Streak</h3>
+            <p>Completed multiple design-to-code challenges to strengthen responsive layouts and component thinking.</p>
+          </article>
+          <article class="achievement-card reveal">
+            <h3>GitHub Consistency</h3>
+            <p>Maintained regular project commits while documenting practical learning in public repositories.</p>
+          </article>
+          <article class="achievement-card reveal">
+            <h3>Portfolio Iterations</h3>
+            <p>Repeatedly improved portfolio quality through feedback, accessibility tweaks, and visual refinement.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="testimonials">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">Testimonials</p>
+          <h2>Feedback from people I have worked with.</h2>
+        </div>
+
+        <div class="testimonial-grid">
+          <article class="testimonial-card reveal">
+            <img src="https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg" alt="Nkosinathi Phuthi" class="avatar">
+            <h3>Nkosinathi Phuthi</h3>
+            <p class="email">nkosinathi.phuthi@email.com</p>
+            <p>Great attention to detail and always open to improving the final result.</p>
+          </article>
+          <article class="testimonial-card reveal">
+            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786" alt="Pelagia Svare" class="avatar">
+            <h3>Pelagia Svare</h3>
+            <p class="email">pelagia.svare@email.com</p>
+            <p>Professional mindset and solid communication throughout our project collaboration.</p>
+          </article>
+          <article class="testimonial-card reveal">
+            <img src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg" alt="Simphiwe Mudiwa" class="avatar">
+            <h3>Simphiwe Mudiwa</h3>
+            <p class="email">simphiwe.mudiwa@email.com</p>
+            <p>Consistently delivered clean layouts with a strong focus on usability and structure.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <p class="section-tag">Contact</p>
+          <h2>Let's build something meaningful together.</h2>
+          <p>Available for collaborations, freelance work, and growth opportunities.</p>
+          <!-- Replace with your details -->
+          <p>Email: thembiencube08@gmail.com</p>
+          <p>Location: Bulawayo, Zimbabwe</p>
+        </div>
+        <form class="contact-form reveal" action="https://formsubmit.co/thembiencube08@gmail.com" method="POST">
+          <input type="text" name="name" required placeholder="Your full name">
+          <input type="email" name="email" required placeholder="your@email.com">
+          <textarea name="message" required rows="5" placeholder="Tell me about your project"></textarea>
+          <button class="btn btn-primary" type="submit">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div class="project-detail-overlay" id="project-detail-overlay" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="project-detail-card">
+      <button class="close-detail" type="button" aria-label="Close project details">×</button>
+      <img id="detail-image" src="" alt="Project detail image">
+      <div class="project-detail-copy">
+        <h3 id="detail-title"></h3>
+        <p id="detail-description" class="detail-description"></p>
+        <p id="detail-details" class="detail-details"></p>
+        <a id="detail-link" class="btn btn-primary" href="#" target="_blank" rel="noreferrer noopener"></a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>&copy; <span id="year"></span> Thembelihle Ncube. All rights reserved.</p>
+      <div class="social-links footer-social">
+        <!-- Replace with your links -->
+        <a href="#" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor" d="M12 .5C5.65.5.5 5.67.5 12.05c0 5.1 3.3 9.42 7.87 10.95.58.1.79-.25.79-.56 0-.28-.01-1.19-.02-2.16-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.04-.72.08-.7.08-.7 1.16.08 1.76 1.19 1.76 1.19 1.02 1.77 2.68 1.26 3.34.96.1-.75.4-1.26.72-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.47.11-3.06 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.62 1.59.23 2.77.11 3.06.74.81 1.18 1.84 1.18 3.1 0 4.43-2.7 5.4-5.26 5.69.41.35.78 1.03.78 2.08 0 1.5-.01 2.71-.01 3.08 0 .31.21.67.8.56A11.58 11.58 0 0 0 23.5 12.05C23.5 5.67 18.35.5 12 .5Z"/>
+          </svg>
+        </a>
+        <a href="#" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor" d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.11 1 2.48 1s2.5 1.12 2.5 2.5ZM.5 8h4V24h-4V8Zm7 0h3.83v2.18h.05c.53-1.01 1.83-2.18 3.76-2.18 4.02 0 4.76 2.65 4.76 6.1V24h-4v-7.8c0-1.86-.03-4.25-2.6-4.25-2.6 0-3 2.03-3 4.12V24h-4V8Z"/>
+          </svg>
+        </a>
+        <a href="mailto:thembiencube08@gmail.com" aria-label="Gmail">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor" d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+          </svg>
+        </a>
+        <a href="#" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor" d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.8A3.95 3.95 0 0 0 3.8 7.75v8.5a3.95 3.95 0 0 0 3.95 3.95h8.5a3.95 3.95 0 0 0 3.95-3.95v-8.5a3.95 3.95 0 0 0-3.95-3.95h-8.5Zm8.98 1.37a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 1.8A3.2 3.2 0 1 0 12 15.2 3.2 3.2 0 0 0 12 8.8Z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
